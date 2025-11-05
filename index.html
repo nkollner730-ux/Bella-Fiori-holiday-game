@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bella Fiori • Holiday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="snow"></div>
+
+  <header>
+    <div class="brand" id="brandResetTarget" title="Press & hold for staff reset">
+      <div class="wreath">🎄</div>
+      <div class="brand-text">
+        <h1>Bella Fiori</h1>
+        <p class="subtitle">Holiday Surprise Game</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="card" id="gameCard">
+      <div class="ornaments">
+        <div class="ornament red"></div>
+        <div class="ornament gold"></div>
+        <div class="ornament green"></div>
+      </div>
+
+      <div class="gift" id="giftBtn" aria-live="polite">
+        <div class="lid"></div>
+        <div class="box">
+          <span class="bow">🎁</span>
+          <span class="cta">Tap to Open Your Gift</span>
+        </div>
+      </div>
+
+      <p class="legal">One play per guest per day. Reveal and show to cashier now to redeem.</p>
+    </section>
+
+    <section class="card result hidden" id="resultCard">
+      <h2 id="resultTitle">You got...</h2>
+      <div class="percent-burst" id="percentBurst">15%</div>
+      <p id="resultNote">Off any eligible in‑store purchase today!</p>
+
+      <div class="redeem">
+        <div class="code">
+          <span class="label">Code:</span>
+          <span id="codeSpan">—</span>
+        </div>
+        <div class="expires" id="expiresSpan">Valid today only</div>
+      </div>
+
+      <button class="btn again hidden" id="againBtn">Play Again</button>
+    </section>
+
+    <section class="card notice hidden" id="lockedCard">
+      <h2>Thanks for playing!</h2>
+      <p>You've already opened a gift today. Come back tomorrow for another surprise. 🌟</p>
+      <div class="redeem mini">
+        <div class="code">
+          <span class="label">Today’s code:</span>
+          <span id="lockedCodeSpan">—</span>
+        </div>
+        <div class="expires" id="lockedExpiresSpan">Show this at checkout today</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="yearSpan"></span> Bella Fiori • Merry & Bright</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
